@@ -1,0 +1,713 @@
+{
+ "code": 1,
+ "msg": "OK",
+ "time": "1798118194",
+ "data": {
+  "title": "开球网ChinaTT积分排行榜",
+  "th": "历史最高",
+  "list": [
+   {
+    "uid": "6822",
+    "score": "2564",
+    "special": "2716",
+    "sex": "2",
+    "realname": "朱雨玲"
+   },
+   {
+    "uid": "45582",
+    "score": "2544",
+    "special": "2720",
+    "sex": "1",
+    "realname": "YAN Sheng"
+   },
+   {
+    "uid": "13986",
+    "score": "2515",
+    "special": "2702",
+    "sex": "1",
+    "realname": "潘登"
+   },
+   {
+    "uid": "6760",
+    "score": "2464",
+    "special": "2912",
+    "sex": "1",
+    "realname": "许锐锋"
+   },
+   {
+    "uid": "355242",
+    "score": "2377",
+    "special": "2378",
+    "sex": "1",
+    "realname": "唐乙仁"
+   },
+   {
+    "uid": "346184",
+    "score": "2376",
+    "special": "2492",
+    "sex": "2",
+    "realname": "李响"
+   },
+   {
+    "uid": "3329",
+    "score": "2373",
+    "special": "2712",
+    "sex": "1",
+    "realname": "李天宇"
+   },
+   {
+    "uid": "100643",
+    "score": "2369",
+    "special": "2419",
+    "sex": "1",
+    "realname": "于世博"
+   },
+   {
+    "uid": "12443",
+    "score": "2367",
+    "special": "2602",
+    "sex": "2",
+    "realname": "李洁"
+   },
+   {
+    "uid": "541934",
+    "score": "2366",
+    "special": "2527",
+    "sex": "1",
+    "realname": "牛泽乾"
+   },
+   {
+    "uid": "411030",
+    "score": "2355",
+    "special": "2416",
+    "sex": "1",
+    "realname": "蔡顺航"
+   },
+   {
+    "uid": "49140",
+    "score": "2345",
+    "special": "2350",
+    "sex": "1",
+    "realname": "何恩"
+   },
+   {
+    "uid": "6437",
+    "score": "2337",
+    "special": "2340",
+    "sex": "1",
+    "realname": "王波"
+   },
+   {
+    "uid": "58156",
+    "score": "2334",
+    "special": "2501",
+    "sex": "1",
+    "realname": "钱海松"
+   },
+   {
+    "uid": "65645",
+    "score": "2326",
+    "special": "2403",
+    "sex": "1",
+    "realname": "冷大棚"
+   },
+   {
+    "uid": "48399",
+    "score": "2323",
+    "special": "2515",
+    "sex": "1",
+    "realname": "肖代利"
+   },
+   {
+    "uid": "314085",
+    "score": "2317",
+    "special": "2364",
+    "sex": "1",
+    "realname": "张育铭"
+   },
+   {
+    "uid": "45572",
+    "score": "2315",
+    "special": "2601",
+    "sex": "1",
+    "realname": "李治"
+   },
+   {
+    "uid": "36357",
+    "score": "2315",
+    "special": "2561",
+    "sex": "2",
+    "realname": "郭艳"
+   },
+   {
+    "uid": "69995",
+    "score": "2312",
+    "special": "2330",
+    "sex": "2",
+    "realname": "冷雨桐"
+   },
+   {
+    "uid": "327454",
+    "score": "2311",
+    "special": "2383",
+    "sex": "1",
+    "realname": "李滨"
+   },
+   {
+    "uid": "558357",
+    "score": "2301",
+    "special": "2426",
+    "sex": "1",
+    "realname": "庞博"
+   },
+   {
+    "uid": "357369",
+    "score": "2285",
+    "special": "2285",
+    "sex": "2",
+    "realname": "LIU Ziling"
+   },
+   {
+    "uid": "45656",
+    "score": "2282",
+    "special": "2508",
+    "sex": "2",
+    "realname": "杨蕙菁"
+   },
+   {
+    "uid": "338255",
+    "score": "2262",
+    "special": "2385",
+    "sex": "1",
+    "realname": "康有德"
+   },
+   {
+    "uid": "37070",
+    "score": "2262",
+    "special": "2602",
+    "sex": "1",
+    "realname": "陈果"
+   },
+   {
+    "uid": "408377",
+    "score": "2256",
+    "special": "2305",
+    "sex": "2",
+    "realname": "刘星池"
+   },
+   {
+    "uid": "355554",
+    "score": "2255",
+    "special": "2308",
+    "sex": "1",
+    "realname": "于溢洋"
+   },
+   {
+    "uid": "54275",
+    "score": "2249",
+    "special": "2341",
+    "sex": "1",
+    "realname": "乔伟卓"
+   },
+   {
+    "uid": "73191",
+    "score": "2237",
+    "special": "2418",
+    "sex": "2",
+    "realname": "于依帆"
+   },
+   {
+    "uid": "107898",
+    "score": "2235",
+    "special": "2399",
+    "sex": "1",
+    "realname": "夏志芃"
+   },
+   {
+    "uid": "88779",
+    "score": "2235",
+    "special": "2310",
+    "sex": "1",
+    "realname": "张积亮"
+   },
+   {
+    "uid": "49202",
+    "score": "2217",
+    "special": "2356",
+    "sex": "1",
+    "realname": "施雨"
+   },
+   {
+    "uid": "45604",
+    "score": "2216",
+    "special": "2528",
+    "sex": "2",
+    "realname": "李戎迪"
+   },
+   {
+    "uid": "54169",
+    "score": "2203",
+    "special": "2333",
+    "sex": "1",
+    "realname": "蒋勋杰"
+   },
+   {
+    "uid": "49200",
+    "score": "2203",
+    "special": "2305",
+    "sex": "1",
+    "realname": "任振宇"
+   },
+   {
+    "uid": "338525",
+    "score": "2195",
+    "special": "2255",
+    "sex": "2",
+    "realname": "高雨欣"
+   },
+   {
+    "uid": "47433",
+    "score": "2191",
+    "special": "2322",
+    "sex": "1",
+    "realname": "黄英俊"
+   },
+   {
+    "uid": "73833",
+    "score": "2187",
+    "special": "2192",
+    "sex": "1",
+    "realname": "李吴迪"
+   },
+   {
+    "uid": "339078",
+    "score": "2186",
+    "special": "2338",
+    "sex": "1",
+    "realname": "黄可可"
+   },
+   {
+    "uid": "360100",
+    "score": "2183",
+    "special": "2197",
+    "sex": "1",
+    "realname": "刘劲"
+   },
+   {
+    "uid": "32800",
+    "score": "2179",
+    "special": "2210",
+    "sex": "1",
+    "realname": "栗新"
+   },
+   {
+    "uid": "339083",
+    "score": "2169",
+    "special": "2215",
+    "sex": "1",
+    "realname": "李沛阳"
+   },
+   {
+    "uid": "85269",
+    "score": "2169",
+    "special": "2183",
+    "sex": "1",
+    "realname": "袁健聪"
+   },
+   {
+    "uid": "66619",
+    "score": "2164",
+    "special": "2172",
+    "sex": "2",
+    "realname": "唐朝丽"
+   },
+   {
+    "uid": "325130",
+    "score": "2160",
+    "special": "2160",
+    "sex": "1",
+    "realname": "周奕峰"
+   },
+   {
+    "uid": "368429",
+    "score": "2153",
+    "special": "2174",
+    "sex": "1",
+    "realname": "徐通"
+   },
+   {
+    "uid": "341064",
+    "score": "2150",
+    "special": "2413",
+    "sex": "1",
+    "realname": "何举才"
+   },
+   {
+    "uid": "338687",
+    "score": "2149",
+    "special": "2181",
+    "sex": "1",
+    "realname": "黄旭辰"
+   },
+   {
+    "uid": "342012",
+    "score": "2148",
+    "special": "2208",
+    "sex": "2",
+    "realname": "彭岚"
+   },
+   {
+    "uid": "420063",
+    "score": "2142",
+    "special": "2150",
+    "sex": "1",
+    "realname": "赵超越"
+   },
+   {
+    "uid": "49185",
+    "score": "2141",
+    "special": "2402",
+    "sex": "1",
+    "realname": "付强"
+   },
+   {
+    "uid": "75088",
+    "score": "2139",
+    "special": "2189",
+    "sex": "1",
+    "realname": "李雨航"
+   },
+   {
+    "uid": "33817",
+    "score": "2136",
+    "special": "2300",
+    "sex": "1",
+    "realname": "杨昱昊"
+   },
+   {
+    "uid": "356845",
+    "score": "2112",
+    "special": "2204",
+    "sex": "2",
+    "realname": "王婉宁"
+   },
+   {
+    "uid": "343134",
+    "score": "2110",
+    "special": "2110",
+    "sex": "1",
+    "realname": "赵致泽"
+   },
+   {
+    "uid": "408779",
+    "score": "2109",
+    "special": "2111",
+    "sex": "2",
+    "realname": "刘家欣"
+   },
+   {
+    "uid": "49304",
+    "score": "2109",
+    "special": "2229",
+    "sex": "1",
+    "realname": "李旭"
+   },
+   {
+    "uid": "713161",
+    "score": "2108",
+    "special": "2201",
+    "sex": "1",
+    "realname": "刘冬炜"
+   },
+   {
+    "uid": "52326",
+    "score": "2108",
+    "special": "2108",
+    "sex": "1",
+    "realname": "程阳"
+   },
+   {
+    "uid": "388002",
+    "score": "2105",
+    "special": "2105",
+    "sex": "1",
+    "realname": "邵鑫"
+   },
+   {
+    "uid": "338526",
+    "score": "2102",
+    "special": "2152",
+    "sex": "2",
+    "realname": "何小雨"
+   },
+   {
+    "uid": "70289",
+    "score": "2102",
+    "special": "2254",
+    "sex": "2",
+    "realname": "姚宇恒"
+   },
+   {
+    "uid": "670571",
+    "score": "2100",
+    "special": "2100",
+    "sex": "1",
+    "realname": "常鑫浩"
+   },
+   {
+    "uid": "47506",
+    "score": "2099",
+    "special": "2197",
+    "sex": "1",
+    "realname": "罗伟"
+   },
+   {
+    "uid": "338570",
+    "score": "2097",
+    "special": "2176",
+    "sex": "2",
+    "realname": "向俊霖"
+   },
+   {
+    "uid": "341949",
+    "score": "2095",
+    "special": "2256",
+    "sex": "1",
+    "realname": "田纪平"
+   },
+   {
+    "uid": "321087",
+    "score": "2095",
+    "special": "2198",
+    "sex": "2",
+    "realname": "张建清"
+   },
+   {
+    "uid": "448947",
+    "score": "2094",
+    "special": "2104",
+    "sex": "1",
+    "realname": "谭鹏"
+   },
+   {
+    "uid": "53879",
+    "score": "2094",
+    "special": "2163",
+    "sex": "2",
+    "realname": "卿雪怡"
+   },
+   {
+    "uid": "338467",
+    "score": "2092",
+    "special": "2220",
+    "sex": "1",
+    "realname": "白亮宇"
+   },
+   {
+    "uid": "339056",
+    "score": "2089",
+    "special": "2172",
+    "sex": "1",
+    "realname": "刘熠"
+   },
+   {
+    "uid": "339065",
+    "score": "2088",
+    "special": "2145",
+    "sex": "2",
+    "realname": "沈子凌"
+   },
+   {
+    "uid": "383291",
+    "score": "2078",
+    "special": "2083",
+    "sex": "2",
+    "realname": "陈潇涵 "
+   },
+   {
+    "uid": "54780",
+    "score": "2078",
+    "special": "2217",
+    "sex": "1",
+    "realname": "侯骏"
+   },
+   {
+    "uid": "37487",
+    "score": "2078",
+    "special": "2208",
+    "sex": "1",
+    "realname": "左军"
+   },
+   {
+    "uid": "425257",
+    "score": "2076",
+    "special": "2089",
+    "sex": "1",
+    "realname": "石岱鑫"
+   },
+   {
+    "uid": "412537",
+    "score": "2072",
+    "special": "2115",
+    "sex": "1",
+    "realname": "孙炜琦"
+   },
+   {
+    "uid": "49283",
+    "score": "2071",
+    "special": "2115",
+    "sex": "1",
+    "realname": "张艺"
+   },
+   {
+    "uid": "88780",
+    "score": "2068",
+    "special": "2203",
+    "sex": "2",
+    "realname": "陈卿可"
+   },
+   {
+    "uid": "38666",
+    "score": "2067",
+    "special": "2131",
+    "sex": "2",
+    "realname": "詹静"
+   },
+   {
+    "uid": "65232",
+    "score": "2066",
+    "special": "2484",
+    "sex": "1",
+    "realname": "芮建军"
+   },
+   {
+    "uid": "348959",
+    "score": "2064",
+    "special": "2087",
+    "sex": "1",
+    "realname": "陈良豪"
+   },
+   {
+    "uid": "346175",
+    "score": "2064",
+    "special": "2105",
+    "sex": "1",
+    "realname": "周靖凯"
+   },
+   {
+    "uid": "785624",
+    "score": "2063",
+    "special": "2063",
+    "sex": "1",
+    "realname": "李嘉真"
+   },
+   {
+    "uid": "355783",
+    "score": "2059",
+    "special": "2124",
+    "sex": "1",
+    "realname": "关礼林"
+   },
+   {
+    "uid": "338528",
+    "score": "2058",
+    "special": "2134",
+    "sex": "2",
+    "realname": "夏紫宁"
+   },
+   {
+    "uid": "508382",
+    "score": "2056",
+    "special": "2062",
+    "sex": "1",
+    "realname": "宋子睿"
+   },
+   {
+    "uid": "355649",
+    "score": "2056",
+    "special": "2064",
+    "sex": "1",
+    "realname": "王森"
+   },
+   {
+    "uid": "388006",
+    "score": "2054",
+    "special": "2079",
+    "sex": "1",
+    "realname": "杨嗣炜"
+   },
+   {
+    "uid": "338592",
+    "score": "2054",
+    "special": "2091",
+    "sex": "1",
+    "realname": "刘文浩"
+   },
+   {
+    "uid": "488413",
+    "score": "2052",
+    "special": "2052",
+    "sex": "1",
+    "realname": "郑凯歌"
+   },
+   {
+    "uid": "1100546",
+    "score": "2050",
+    "special": "2150",
+    "sex": "1",
+    "realname": "张晋豪"
+   },
+   {
+    "uid": "339311",
+    "score": "2050",
+    "special": "2050",
+    "sex": "1",
+    "realname": "盛观峻"
+   },
+   {
+    "uid": "57608",
+    "score": "2050",
+    "special": "2123",
+    "sex": "1",
+    "realname": "刘展菖"
+   },
+   {
+    "uid": "410363",
+    "score": "2043",
+    "special": "2308",
+    "sex": "1",
+    "realname": "汪仙明"
+   },
+   {
+    "uid": "388519",
+    "score": "2043",
+    "special": "2050",
+    "sex": "2",
+    "realname": "王晚秋"
+   },
+   {
+    "uid": "331579",
+    "score": "2043",
+    "special": "2304",
+    "sex": "1",
+    "realname": "孙滔"
+   },
+   {
+    "uid": "69993",
+    "score": "2043",
+    "special": "2175",
+    "sex": "2",
+    "realname": "管心愿"
+   },
+   {
+    "uid": "54230",
+    "score": "2040",
+    "special": "2124",
+    "sex": "1",
+    "realname": "吴远毅"
+   }
+  ],
+  "province": "四川",
+  "myuid": 0
+ }
+}

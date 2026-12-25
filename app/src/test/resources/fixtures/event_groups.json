@@ -1,0 +1,683 @@
+{
+ "code": 1,
+ "msg": "",
+ "time": "1798118199",
+ "data": {
+  "7243761": {
+   "groups": [
+    [
+     {
+      "uid": "408348",
+      "uid11": "0",
+      "username11": "",
+      "username": "严燊林",
+      "realname": "严燊林",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "408826",
+      "uid11": "0",
+      "username11": "",
+      "username": "黄凯",
+      "realname": "黄凯",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "558210",
+      "uid11": "0",
+      "username11": "",
+      "username": "李然",
+      "realname": "李然",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "666255",
+      "uid11": "0",
+      "username11": "",
+      "username": "蒋宗良",
+      "realname": "蒋宗良",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "933739",
+      "uid11": "0",
+      "username11": "",
+      "username": "王魁",
+      "realname": "王魁",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "448891",
+      "uid11": "0",
+      "username11": "",
+      "username": "袁芳",
+      "realname": "袁芳",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "447424",
+      "uid11": "0",
+      "username11": "",
+      "username": "杨博",
+      "realname": "杨博",
+      "groupid": "724376112",
+      "tablenum": "1",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "381545",
+      "uid11": "0",
+      "username11": "",
+      "username": "朱启精",
+      "realname": "朱启精",
+      "groupid": "724376113",
+      "tablenum": "2",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "542918",
+      "uid11": "0",
+      "username11": "",
+      "username": "张帅",
+      "realname": "张帅",
+      "groupid": "724376113",
+      "tablenum": "2",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "338033",
+      "uid11": "0",
+      "username11": "",
+      "username": "樊俊杰",
+      "realname": "樊俊杰",
+      "groupid": "724376113",
+      "tablenum": "2",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "384382",
+      "uid11": "0",
+      "username11": "",
+      "username": "李柄言",
+      "realname": "李柄言",
+      "groupid": "724376113",
+      "tablenum": "2",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "461737",
+      "uid11": "0",
+      "username11": "",
+      "username": "夏博",
+      "realname": "夏博",
+      "groupid": "724376113",
+      "tablenum": "2",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "730958",
+      "uid11": "0",
+      "username11": "",
+      "username": "曾泰然",
+      "realname": "曾泰然",
+      "groupid": "724376113",
+      "tablenum": "2",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "339069",
+      "uid11": "0",
+      "username11": "",
+      "username": "李庚",
+      "realname": "李庚",
+      "groupid": "724376114",
+      "tablenum": "3",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "484431",
+      "uid11": "0",
+      "username11": "",
+      "username": "贾品柯",
+      "realname": "贾品柯",
+      "groupid": "724376114",
+      "tablenum": "3",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "488187",
+      "uid11": "0",
+      "username11": "",
+      "username": "罗遥逸",
+      "realname": "罗遥逸",
+      "groupid": "724376114",
+      "tablenum": "3",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "402731",
+      "uid11": "0",
+      "username11": "",
+      "username": "杨涛",
+      "realname": "杨涛",
+      "groupid": "724376114",
+      "tablenum": "3",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "413643",
+      "uid11": "0",
+      "username11": "",
+      "username": "许锐",
+      "realname": "许锐",
+      "groupid": "724376114",
+      "tablenum": "3",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "506034",
+      "uid11": "0",
+      "username11": "",
+      "username": "廖彦庆",
+      "realname": "廖彦庆",
+      "groupid": "724376114",
+      "tablenum": "3",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "838057",
+      "uid11": "0",
+      "username11": "",
+      "username": "孙文武",
+      "realname": "孙文武",
+      "groupid": "724376115",
+      "tablenum": "4",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "313136",
+      "uid11": "0",
+      "username11": "",
+      "username": "张成隆",
+      "realname": "张成隆",
+      "groupid": "724376115",
+      "tablenum": "4",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "575191",
+      "uid11": "0",
+      "username11": "",
+      "username": "李峻锋",
+      "realname": "李峻锋",
+      "groupid": "724376115",
+      "tablenum": "4",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "345788",
+      "uid11": "0",
+      "username11": "",
+      "username": "李波",
+      "realname": "李波",
+      "groupid": "724376115",
+      "tablenum": "4",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "416963",
+      "uid11": "0",
+      "username11": "",
+      "username": "雷浩洋",
+      "realname": "雷浩洋",
+      "groupid": "724376115",
+      "tablenum": "4",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "471576",
+      "uid11": "0",
+      "username11": "",
+      "username": "杨芸茜",
+      "realname": "杨芸茜",
+      "groupid": "724376115",
+      "tablenum": "4",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "353640",
+      "uid11": "0",
+      "username11": "",
+      "username": "王智永",
+      "realname": "王智永",
+      "groupid": "724376116",
+      "tablenum": "5",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "379472",
+      "uid11": "0",
+      "username11": "",
+      "username": "余鸿",
+      "realname": "余鸿",
+      "groupid": "724376116",
+      "tablenum": "5",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "464243",
+      "uid11": "0",
+      "username11": "",
+      "username": "杜望",
+      "realname": "杜望",
+      "groupid": "724376116",
+      "tablenum": "5",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "469869",
+      "uid11": "0",
+      "username11": "",
+      "username": "张鑫果",
+      "realname": "张鑫果",
+      "groupid": "724376116",
+      "tablenum": "5",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "383035",
+      "uid11": "0",
+      "username11": "",
+      "username": "黄勇",
+      "realname": "黄勇",
+      "groupid": "724376116",
+      "tablenum": "5",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "996750",
+      "uid11": "0",
+      "username11": "",
+      "username": "廖春兰",
+      "realname": "廖春兰",
+      "groupid": "724376116",
+      "tablenum": "5",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "54027",
+      "uid11": "0",
+      "username11": "",
+      "username": "许晶",
+      "realname": "许晶",
+      "groupid": "724376117",
+      "tablenum": "6",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "345835",
+      "uid11": "0",
+      "username11": "",
+      "username": "代朋程",
+      "realname": "代朋程",
+      "groupid": "724376117",
+      "tablenum": "6",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "505174",
+      "uid11": "0",
+      "username11": "",
+      "username": "张轲",
+      "realname": "张轲",
+      "groupid": "724376117",
+      "tablenum": "6",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "491681",
+      "uid11": "0",
+      "username11": "",
+      "username": "李汶蓬",
+      "realname": "李汶蓬",
+      "groupid": "724376117",
+      "tablenum": "6",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "103437",
+      "uid11": "0",
+      "username11": "",
+      "username": "路怀广",
+      "realname": "路怀广",
+      "groupid": "724376117",
+      "tablenum": "6",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "467707",
+      "uid11": "0",
+      "username11": "",
+      "username": "裴子蕊",
+      "realname": "裴子蕊",
+      "groupid": "724376117",
+      "tablenum": "6",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "367746",
+      "uid11": "0",
+      "username11": "",
+      "username": "刘博文",
+      "realname": "刘博文",
+      "groupid": "724376118",
+      "tablenum": "7",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "53998",
+      "uid11": "0",
+      "username11": "",
+      "username": "毛羽",
+      "realname": "毛羽",
+      "groupid": "724376118",
+      "tablenum": "7",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "438553",
+      "uid11": "0",
+      "username11": "",
+      "username": "张凌云",
+      "realname": "张凌云",
+      "groupid": "724376118",
+      "tablenum": "7",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "457892",
+      "uid11": "0",
+      "username11": "",
+      "username": "胡宇航",
+      "realname": "胡宇航",
+      "groupid": "724376118",
+      "tablenum": "7",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "631035",
+      "uid11": "0",
+      "username11": "",
+      "username": "高瑞明",
+      "realname": "高瑞明",
+      "groupid": "724376118",
+      "tablenum": "7",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "1249810",
+      "uid11": "0",
+      "username11": "",
+      "username": "申奥",
+      "realname": "申奥",
+      "groupid": "724376118",
+      "tablenum": "7",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "49115",
+      "uid11": "0",
+      "username11": "",
+      "username": "何成绩",
+      "realname": "何成绩",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "365046",
+      "uid11": "0",
+      "username11": "",
+      "username": "黄兵",
+      "realname": "黄兵",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "429411",
+      "uid11": "0",
+      "username11": "",
+      "username": "李明生",
+      "realname": "李明生",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "383769",
+      "uid11": "0",
+      "username11": "",
+      "username": "陈敏",
+      "realname": "陈敏",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "496316",
+      "uid11": "0",
+      "username11": "",
+      "username": "李家玮",
+      "realname": "李家玮",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "788501",
+      "uid11": "0",
+      "username11": "",
+      "username": "陶传勇",
+      "realname": "陶传勇",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "419891",
+      "uid11": "0",
+      "username11": "",
+      "username": "彭政",
+      "realname": "彭政",
+      "groupid": "724376119",
+      "tablenum": "8-9",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ],
+    [
+     {
+      "uid": "394162",
+      "uid11": "0",
+      "username11": "",
+      "username": "刘博文",
+      "realname": "刘博文",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "49197",
+      "uid11": "0",
+      "username11": "",
+      "username": "贺诗凯",
+      "realname": "贺诗凯",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "797293",
+      "uid11": "0",
+      "username11": "",
+      "username": "龚剑",
+      "realname": "龚剑",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "392632",
+      "uid11": "0",
+      "username11": "",
+      "username": "刘杭",
+      "realname": "刘杭",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "376798",
+      "uid11": "0",
+      "username11": "",
+      "username": "范琨",
+      "realname": "范琨",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "369612",
+      "uid11": "0",
+      "username11": "",
+      "username": "饶邦伟",
+      "realname": "饶邦伟",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     },
+     {
+      "uid": "1258503",
+      "uid11": "0",
+      "username11": "",
+      "username": "孙一冉",
+      "realname": "孙一冉",
+      "groupid": "724376120",
+      "tablenum": "9-10",
+      "starttime": "1798079400",
+      "teamname": ""
+     }
+    ]
+   ],
+   "ifManage": -1,
+   "ifKnock": 0,
+   "ifGames": 1,
+   "groups_tablenum": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8-9",
+    "9-10"
+   ],
+   "starttimes": [
+    "10:30",
+    "10:30",
+    "10:30",
+    "10:30",
+    "10:30",
+    "10:30",
+    "10:30",
+    "10:30",
+    "10:30"
+   ],
+   "ready": "1",
+   "ifGameReady": true
+  }
+ }
+}

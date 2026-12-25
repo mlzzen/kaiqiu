@@ -1,0 +1,373 @@
+{
+ "code": 1,
+ "msg": "",
+ "time": "1798118194",
+ "data": {
+  "total": 1042908,
+  "per_page": 20,
+  "current_page": 1,
+  "last_page": 52146,
+  "data": [
+   {
+    "username2": "樊振东",
+    "realname": "樊振东",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2944",
+    "maxscore": "3096",
+    "minscore": "2813",
+    "maxScoreTheYear": "2972",
+    "uid": "15865",
+    "resideprovince": "",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "马龙",
+    "realname": "马龙",
+    "sex": "1",
+    "birthyear": "1988",
+    "score": "2874",
+    "maxscore": "3131",
+    "minscore": "2839",
+    "maxScoreTheYear": "2874",
+    "uid": "6745",
+    "resideprovince": "北京",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "卡尔德拉诺",
+    "realname": "卡尔德拉诺",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2783",
+    "maxscore": "2885",
+    "minscore": "2650",
+    "maxScoreTheYear": "2741",
+    "uid": "26222",
+    "resideprovince": "巴西",
+    "residecity": "巴西",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "小勒布伦",
+    "realname": "小勒布伦",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2779",
+    "maxscore": "2877",
+    "minscore": "2500",
+    "maxScoreTheYear": "2761",
+    "uid": "365146",
+    "resideprovince": "法国",
+    "residecity": "法国",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "王楚钦",
+    "realname": "王楚钦",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2775",
+    "maxscore": "2951",
+    "minscore": "2731",
+    "maxScoreTheYear": "2877",
+    "uid": "54760",
+    "resideprovince": "北京",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "张本智和",
+    "realname": "张本智和",
+    "sex": "1",
+    "birthyear": "2003",
+    "score": "2763",
+    "maxscore": "2917",
+    "minscore": "2531",
+    "maxScoreTheYear": "2744",
+    "uid": "47816",
+    "resideprovince": "日本",
+    "residecity": "日本",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "莫雷高德",
+    "realname": "莫雷高德",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2742",
+    "maxscore": "2827",
+    "minscore": "2445",
+    "maxScoreTheYear": "2779",
+    "uid": "71533",
+    "resideprovince": "瑞典",
+    "residecity": "瑞典",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "林昀儒",
+    "realname": "林昀儒",
+    "sex": "1",
+    "birthyear": "2001",
+    "score": "2735",
+    "maxscore": "2899",
+    "minscore": "2459",
+    "maxScoreTheYear": "2738",
+    "uid": "73052",
+    "resideprovince": "台湾",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "户上隼辅",
+    "realname": "户上隼辅",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2733",
+    "maxscore": "2819",
+    "minscore": "2648",
+    "maxScoreTheYear": "2688",
+    "uid": "95063",
+    "resideprovince": "日本",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "林诗栋",
+    "realname": "林诗栋",
+    "sex": "1",
+    "birthyear": "2005",
+    "score": "2731",
+    "maxscore": "2896",
+    "minscore": "2292",
+    "maxScoreTheYear": "2756",
+    "uid": "93048",
+    "resideprovince": "海南",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "许昕",
+    "realname": "许昕",
+    "sex": "1",
+    "birthyear": "1990",
+    "score": "2726",
+    "maxscore": "3090",
+    "minscore": "2726",
+    "maxScoreTheYear": "2726",
+    "uid": "6748",
+    "resideprovince": "上海",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "李尚洙",
+    "realname": "李尚洙",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2725",
+    "maxscore": "2903",
+    "minscore": "2678",
+    "maxScoreTheYear": "2725",
+    "uid": "12019",
+    "resideprovince": "韩国",
+    "residecity": "韩国",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "张禹珍",
+    "realname": "张禹珍",
+    "sex": "1",
+    "birthyear": "1995",
+    "score": "2724",
+    "maxscore": "2898",
+    "minscore": "2650",
+    "maxScoreTheYear": "2713",
+    "uid": "21742",
+    "resideprovince": "",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "大岛祐哉",
+    "realname": "大岛祐哉",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2710",
+    "maxscore": "2859",
+    "minscore": "2695",
+    "maxScoreTheYear": "2773",
+    "uid": "29006",
+    "resideprovince": "",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "周启豪",
+    "realname": "周启豪",
+    "sex": "1",
+    "birthyear": "1997",
+    "score": "2709",
+    "maxscore": "2940",
+    "minscore": "2619",
+    "maxScoreTheYear": "2721",
+    "uid": "15856",
+    "resideprovince": "广东",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "大勒布伦",
+    "realname": "大勒布伦",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2708",
+    "maxscore": "2832",
+    "minscore": "2400",
+    "maxScoreTheYear": "2723",
+    "uid": "365147",
+    "resideprovince": "法国",
+    "residecity": "法国",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "孙颖莎",
+    "realname": "孙颖莎",
+    "sex": "2",
+    "birthyear": "0",
+    "score": "2706",
+    "maxscore": "2753",
+    "minscore": "2337",
+    "maxScoreTheYear": "2692",
+    "uid": "56266",
+    "resideprovince": "河北",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "松岛辉空",
+    "realname": "松岛辉空",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2705",
+    "maxscore": "2806",
+    "minscore": "2449",
+    "maxScoreTheYear": "2746",
+    "uid": "107413",
+    "resideprovince": "日本",
+    "residecity": "日本",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "徐晨皓",
+    "realname": "徐晨皓",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2699",
+    "maxscore": "2951",
+    "minscore": "2699",
+    "maxScoreTheYear": "2699",
+    "uid": "15871",
+    "resideprovince": "北京",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   },
+   {
+    "username2": "有延大梦",
+    "realname": "有延大梦",
+    "sex": "1",
+    "birthyear": "0",
+    "score": "2693",
+    "maxscore": "2715",
+    "minscore": "2650",
+    "maxScoreTheYear": "2693",
+    "uid": "47820",
+    "resideprovince": "",
+    "residecity": "",
+    "th": [
+     "积分",
+     "北京积分",
+     "全球积分"
+    ]
+   }
+  ]
+ }
+}

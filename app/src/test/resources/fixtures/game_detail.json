@@ -1,0 +1,61 @@
+{
+ "code": 1,
+ "msg": "",
+ "time": "1798118231",
+ "data": {
+  "winCount1": 0,
+  "winCount2": 1,
+  "current_game": {
+   "ifScoreCal": "0",
+   "gameid": "31301223",
+   "comment": "",
+   "flag": "0",
+   "eventid": "286160",
+   "groupid": "-1",
+   "uid1": "339069",
+   "username1": "成都胖胖熊",
+   "uid2": "353640",
+   "username2": "抽象派黑马",
+   "result1": "1",
+   "result2": "2",
+   "change_score1": "尚未计算",
+   "change_score2": "尚未计算",
+   "after_score1": "0",
+   "after_score2": "0",
+   "title": "20261224 乒乓阵地·省体中心⭐️“疯狂星期四教练员杯”⭐️公开组挑战赛（周四）",
+   "start_time": "2026-12-24",
+   "before_score1": 0,
+   "before_score2": 0,
+   "realname1": "李庚",
+   "score1": "1891",
+   "realname2": "王智永",
+   "score2": "1839",
+   "headImg1": "https://oss.kaiqiu.cc/avatar/000/33/90/69_avatar_big_3.jpg",
+   "headImg2": "https://oss.kaiqiu.cc/avatar/000/35/36/40_avatar_big.jpg"
+  },
+  "history_game": [
+   {
+    "ifScoreCal": "0",
+    "gameid": "31301223",
+    "flag": "0",
+    "eventid": "286160",
+    "groupid": "-1",
+    "uid1": "339069",
+    "username1": "成都胖胖熊",
+    "uid2": "353640",
+    "username2": "抽象派黑马",
+    "result1": "1",
+    "result2": "2",
+    "change_score1": "尚未计算",
+    "change_score2": "尚未计算",
+    "after_score1": "尚未计算",
+    "after_score2": "尚未计算",
+    "title": "20261224 乒乓阵地·省体中心⭐️“疯狂星期四教练员杯”⭐️公开组挑战赛（周四）",
+    "start_time": "2026-12-24",
+    "before_score1": "1892",
+    "before_score2": "1859",
+    "realname2": "王智永"
+   }
+  ]
+ }
+}
